@@ -3,3 +3,6 @@ function add(a, b) {
 }
 
 module.exports = { add };
+
+/** Returns the input unchanged (tec1). */
+function identitytec1(x) { return x; }
